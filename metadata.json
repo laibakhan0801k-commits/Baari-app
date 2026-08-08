@@ -1,0 +1,6 @@
+{
+  "name": "Baari",
+  "description": "Sarkari schedule jhoota hai. Aap ki gali sach jaanti hai. Electricity-first evidence & verification flow with live AI reasoning, weather context, and complaint lifecycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
